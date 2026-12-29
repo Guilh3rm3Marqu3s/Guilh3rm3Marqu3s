@@ -1,0 +1,14 @@
+{
+  "type": "season",
+  "fileName": "south-seasons.svg",
+  "growingAnimation": true,
+  "backgroundColor": "#0d1117",
+  "foregroundColor": "#c9d1d9",
+  "strongColor": "#fbbf24",
+  "weakColor": "#6e7681",
+  "radarColor": "#2dd4bf",
+  "contribColors1": ["#21262d", "#f6c667", "#f0883e", "#d9572b", "#a63a1e"],
+  "contribColors2": ["#21262d", "#d6ecff", "#9ccfff", "#5aa9f0", "#2f74c9"],
+  "contribColors3": ["#21262d", "#ffd3e8", "#ff9ccb", "#f062a4", "#c23a82"],
+  "contribColors4": ["#21262d", "#b7f0a8", "#6fdc6c", "#35b04c", "#1c7f3a"]
+}
